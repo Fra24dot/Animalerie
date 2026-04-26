@@ -19,11 +19,11 @@ namespace Animalerie.Models.Base
         
         public Gender Gender { get; private set; }
 
-        public Date Arrival {  get; private set; }
+        public DateTime Arrival {  get; private set; }
 
         public abstract double DeathProbability { get; }
 
-        public Animal (string name, int weight, int height, int age, Gender gender, Date arrival)
+        public Animal (string name, int weight, int height, int age, Gender gender, DateTime arrival)
         {
             Name = name;
             Weight = weight;
